@@ -1,2 +1,2 @@
-* customSidebar item 1
+* [testlink](google.de)
 * customSidebar item 2
