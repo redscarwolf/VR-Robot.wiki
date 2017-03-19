@@ -8,4 +8,4 @@ Dies ist ein testeintrag um die Wiki mal zu überprüfen.
 
 
 # Interessant:
-* [kontinuosInegration mit Unity](https://github.com/integrations/unity-cloud-build)
+* [continuousInegration mit Unity](https://github.com/integrations/unity-cloud-build)
