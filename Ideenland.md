@@ -3,8 +3,8 @@
 [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
 
 ----------
-
-## Inspirations-Videos
+## Links
+### Inspirations-Videos
 
 * [robotor und mensch arbeiten zusammen](https://www.youtube.com/watch?v=aR5N2Jl8k14)
 * Ein robotor der sich nach meiner Bewegung ausrichtet. Bzw darauf Rücksicht nimmt. <https://www.youtube.com/watch?v=FJJe8PXEUhk>
@@ -22,22 +22,22 @@
     * [Wall-E + EVE (Wall-E)](https://de.wikipedia.org/wiki/WALL%C2%B7E_%E2%80%93_Der_Letzte_r%C3%A4umt_die_Erde_auf)
 
 
-## Kunst-Videos Optische Inspiration
+### Kunst-Videos Optische Inspiration
 * <https://www.youtube.com/watch?v=BC2dRkm8ATU>
 * <https://www.youtube.com/watch?v=fd_9qwpzVBQ>
 
 
 
-## Interaktion und Immersion 
+### Interaktion und Immersion 
 * [Erfahrungen Probleme mit VR von google](https://www.youtube.com/watch?v=lGUmTQgbiAY)
 
-## Info
+### Info
 * [von Char Erzeugung bis in Unity Animiert](https://www.youtube.com/watch?v=bYMZVfWvPdI)
 
 ----------
-# Ideen
+## Ideen
 
-## Themenideen Ansätze
+### Themenideen Ansätze
 
 * Robotor fremdsteuern, indem man wie bei dem Film "Avatar" eine art Steuereinheit in VR benutzt.
 * Autonomesfahren
@@ -47,7 +47,7 @@
 * Modularer Robotor, Benutzer kann dem Robotor Augen/Nase/Ohren/Mund/Bohrmaschine etc. montieren
 * Kochen/Gitarre/Tanzen/Tischtennis lernen mit einem Robotor. wäre Skriptbar 
 
-## Umsetzung Ideen
+### Umsetzung Ideen
 
 * Das Gesicht und Emotionen lassen sich leicht über ein 2D-Fläche als 2D-Animation darstellen.
 * Vr-film leicht zu skripten, mit interaktion
