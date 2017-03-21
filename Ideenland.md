@@ -49,7 +49,8 @@
 * Robotor wird von einem Menschen Gesteuert, eigentliche Testperson weis nichts davon. (Benötigt zwei VRs und vernetzung, oder einen am PC)
 * ein "humanoider"/menschlicher Robotor währe einfacher zu animieren, da Unity dies sehr einfach unterstützt und viele animationen für menschen zur Verfügung stehen
 
-## Umsetzung, was ist machbar mit VR, stärken und schwächen
+## Umsetzung
+Was ist machbar mit VR, stärken und schwächen
 ### Interaktion und Immersion 
 * [Erfahrungen Probleme mit VR von google](https://www.youtube.com/watch?v=lGUmTQgbiAY)
 
