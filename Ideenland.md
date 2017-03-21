@@ -2,28 +2,6 @@
 
 [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
 
-# Ideenfindung -Links
-Hinweis: Um das Markdown gut darzustellen kann man zum Beispiel Visual Studio Code verwenden.
-1. Öffnen 
-2. `STRG + Umschalttaste + V` Drücken um Markdown-Ansicht anzuzeigen
-
-
-## Das Projekt:(Kopie aus Aufgabenstellung von Boger)
-
-### WAS SOLL EIN KOMMUNIKATIONSROBOTER KÖNNEN?
-Unterhalten? Informieren? Lehren? In Liebesfragen beraten? Aus den Handlinien lesen?
-Komplexe Matheaufgaben lösen? Die Abschlussarbeit präsentieren? Seltene
-Lieblingsgerichte kochen oder Reime dichten?
-Ihr habt vollkommene Freiheit in der Auswahl, was euer KOMMUNIKATIONSROBOTER
-können soll. Ihr müsst es halt nur auch wirklich Programmieren (liebe Informatiker).
-
-### WIE SIEHT EURER KOMMUNIKATIONSROBOTER AUS?
-Kommunikation braucht Kommunikationsformen, also eine Form, die gestaltet werden will.
-Der Form ist im VR Raum keine Grenze gesetzt.
-Zu Gestalten ist die äußere Form, die Bewegung, die Interaktion, also alles was den
-KOMMUNIKATIONSROBOTER ausmacht. Zur Gestaltung stehen uns verschiedene Tools
-wie z.b. auch das Programm „Medium“ für die Occulus Rift zur Verfügung.
-
 ----------
 
 ## Inspirations-Videos
@@ -48,19 +26,12 @@ wie z.b. auch das Programm „Medium“ für die Occulus Rift zur Verfügung.
 * <https://www.youtube.com/watch?v=BC2dRkm8ATU>
 * <https://www.youtube.com/watch?v=fd_9qwpzVBQ>
 
-## Technische Referenzen
-* <https://www.masterstudiodesign.ch/projects/haptik-in-virtual-reality>
-* <https://www.e-teaching.org/didaktik/gestaltung/vr/>
-* <https://www.oculus.com/medium/>
-* <https://unity3d.com>
 
-## Hardware
-* [Vive Tracker](https://www.vive.com/de/vive-tracker-for-developer/)
 
 ## Interaktion und Immersion 
 * [Erfahrungen Probleme mit VR von google](https://www.youtube.com/watch?v=lGUmTQgbiAY)
 
-## Kdler Info
+## Info
 * [von Char Erzeugung bis in Unity Animiert](https://www.youtube.com/watch?v=bYMZVfWvPdI)
 
 ----------
