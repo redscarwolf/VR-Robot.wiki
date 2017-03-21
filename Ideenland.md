@@ -3,6 +3,7 @@
 * [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
 * zu [Links](#links)
 * zu [Ideen](#ideen)
+* zu [Umsetzung](#umsetzung)
 ----------
 ## Links
 ### Inspirations-Videos
@@ -27,14 +28,6 @@
 * <https://www.youtube.com/watch?v=BC2dRkm8ATU>
 * <https://www.youtube.com/watch?v=fd_9qwpzVBQ>
 
-
-
-### Interaktion und Immersion 
-* [Erfahrungen Probleme mit VR von google](https://www.youtube.com/watch?v=lGUmTQgbiAY)
-
-### Info
-* [von Char Erzeugung bis in Unity Animiert](https://www.youtube.com/watch?v=bYMZVfWvPdI)
-
 ----------
 ## Ideen
 
@@ -48,9 +41,18 @@
 * Modularer Robotor, Benutzer kann dem Robotor Augen/Nase/Ohren/Mund/Bohrmaschine etc. montieren
 * Kochen/Gitarre/Tanzen/Tischtennis lernen mit einem Robotor. wäre Skriptbar 
 
+---
 ### Umsetzung Ideen
 
 * Das Gesicht und Emotionen lassen sich leicht über ein 2D-Fläche als 2D-Animation darstellen.
 * Vr-film leicht zu skripten, mit interaktion
 * Robotor wird von einem Menschen Gesteuert, eigentliche Testperson weis nichts davon. (Benötigt zwei VRs und vernetzung, oder einen am PC)
 * ein "humanoider"/menschlicher Robotor währe einfacher zu animieren, da Unity dies sehr einfach unterstützt und viele animationen für menschen zur Verfügung stehen
+
+## Umsetzung, was ist machbar mit VR, stärken und schwächen
+### Interaktion und Immersion 
+* [Erfahrungen Probleme mit VR von google](https://www.youtube.com/watch?v=lGUmTQgbiAY)
+
+### Info
+* [von Char Erzeugung bis in Unity Animiert](https://www.youtube.com/watch?v=bYMZVfWvPdI)
+
