@@ -2,7 +2,7 @@
 ------
 * [Ideenland](https://github.com/redscarwolf/VR-Robot/wiki/Ideenland)
 * [Kreativ-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/Kreativ-Ecke)
-* [Technik-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/2end-page)
+* [Technik-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/Technik-Ecke)
 
 # Tutorial
 * greifen und teleporter, <https://www.raywenderlich.com/149239/htc-vive-tutorial-unity>
