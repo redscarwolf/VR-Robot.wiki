@@ -41,7 +41,6 @@
 * Modularer Robotor, Benutzer kann dem Robotor Augen/Nase/Ohren/Mund/Bohrmaschine etc. montieren
 * Kochen/Gitarre/Tanzen/Tischtennis lernen mit einem Robotor. wäre Skriptbar 
 
----
 ### Umsetzung Ideen
 
 * Das Gesicht und Emotionen lassen sich leicht über ein 2D-Fläche als 2D-Animation darstellen.
@@ -49,6 +48,8 @@
 * Robotor wird von einem Menschen Gesteuert, eigentliche Testperson weis nichts davon. (Benötigt zwei VRs und vernetzung, oder einen am PC)
 * ein "humanoider"/menschlicher Robotor währe einfacher zu animieren, da Unity dies sehr einfach unterstützt und viele animationen für menschen zur Verfügung stehen
 
+
+---------------------------
 ## Umsetzung
 Was ist machbar mit VR, stärken und schwächen
 ### Interaktion und Immersion 
