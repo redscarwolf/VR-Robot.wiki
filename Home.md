@@ -1,8 +1,8 @@
 # Welcome to the VR-Robot wiki!
 ------
-[Ideenland]()
-[Kreativ-Ecke]()
-[Technik-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/2end-page)
+* [Ideenland]()
+* [Kreativ-Ecke]()
+* [Technik-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/2end-page)
 
 # Tutorial
 * greifen und teleporter, <https://www.raywenderlich.com/149239/htc-vive-tutorial-unity>
