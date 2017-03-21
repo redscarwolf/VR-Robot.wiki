@@ -18,7 +18,7 @@ Hinweis: Um das Markdown gut darzustellen kann man zum Beispiel Visual Studio Co
     * das tutorial auf dem er aufbaut [roll-a-ball-tut](https://unity3d.com/de/learn/tutorials/projects/roll-ball-tutorial)
     * um testtools für unity zu bekommen im assetstore `Unity Test Tools` eingeben
     * marcel: meine Einschätzung ist das test uns auf jedenfall langsamer machen was schlecht ist, aber wenn wir zu schwerer Gamelogik/Robotorlogik kommen sollten, würde ich test schreiben. cool ist auch, dass es etwas wie contious integration von Unity gibt. Soll heißen ihr commited etwas auf GitHub und der Server von Unity tut automatisch alle test ausführen im Hintergrund und benachrichtigt einen dann per Email. Frage ist ob die Konfiguration den Nutzen wert ist. Bislang scheint auf mich die konfiguartion aber sehr einfach.
-    * [continuousInegration mit Unity](https://github.com/integrations/unity-cloud-build)
+* [continuousInegration mit Unity](https://github.com/integrations/unity-cloud-build)
 
 ## Unity - Anleitungen:
 
