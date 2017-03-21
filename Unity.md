@@ -1,15 +1,4 @@
-
-
-## Tutorial
-* greifen und teleporter, <https://www.raywenderlich.com/149239/htc-vive-tutorial-unity>
-
-
-
-
 # Unity
-Hinweis: Um das Markdown gut darzustellen kann man zum Beispiel Visual Studio Code verwenden.
-1. Öffnen 
-2. `STRG + Umschalttaste + V` Drücken um Markdown-Ansicht anzuzeigen
 
 ## Unity Tool:
 * [VR-Editor](http://www.vrnerds.de/unity-editor-vr-veroeffentlicht/) ist noch in einer Entwicklungsphase. [Anleitung](https://docs.google.com/document/d/1IFQve5gAOb1gQzIhhtEr3WLrctJhsoJxl6j07pg2DYA/edit)
@@ -20,9 +9,13 @@ Hinweis: Um das Markdown gut darzustellen kann man zum Beispiel Visual Studio Co
     * marcel: meine Einschätzung ist das test uns auf jedenfall langsamer machen was schlecht ist, aber wenn wir zu schwerer Gamelogik/Robotorlogik kommen sollten, würde ich test schreiben. cool ist auch, dass es etwas wie contious integration von Unity gibt. Soll heißen ihr commited etwas auf GitHub und der Server von Unity tut automatisch alle test ausführen im Hintergrund und benachrichtigt einen dann per Email. Frage ist ob die Konfiguration den Nutzen wert ist. Bislang scheint auf mich die konfiguartion aber sehr einfach.
 * [continuousInegration mit Unity](https://github.com/integrations/unity-cloud-build)
 
-## Unity - Anleitungen:
+## Unity - Anleitungen/Tutorials:
 
-### Youtube - Links
+### Interaktion
+* greifen und teleporter, <https://www.raywenderlich.com/149239/htc-vive-tutorial-unity>
 
+### Einstieg
 * [Unity 5 Basics](https://www.youtube.com/watch?v=Ep0rlBQRcVc)
+
+### Sonstiges
 * [Making a Simple Game in Unity(Part 1)](https://www.youtube.com/watch?v=qwuPiaFU37w), [Part 2](https://www.youtube.com/watch?v=PqRA3fXVJ6M), [Part 3](https://www.youtube.com/watch?v=Tg4bgOR2HDM), [Part 4](https://www.youtube.com/watch?v=Pi78XUhheD0)
