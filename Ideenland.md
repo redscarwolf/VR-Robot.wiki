@@ -1,7 +1,8 @@
 # Ideen für VR-Robot
 
-[Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
-
+* [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
+* zu [Links](#links)
+* zu [Ideeen](#Ideen)
 ----------
 ## Links
 ### Inspirations-Videos
