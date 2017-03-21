@@ -2,7 +2,7 @@
 
 * [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
 * zu [Links](#links)
-* zu [Ideeen](#ideen)
+* zu [Ideen](#ideen)
 ----------
 ## Links
 ### Inspirations-Videos
