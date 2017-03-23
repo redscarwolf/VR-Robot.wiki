@@ -25,6 +25,7 @@
 
 ### Kino-Filme
 * 2001 Odyssee im Weltraum(1968) (mit KI: Hal9000)
+    * die Ki taucht etwa nach einer Std im Film auf. 
 
 ### Kunst-Videos Optische Inspiration
 * <https://www.youtube.com/watch?v=BC2dRkm8ATU>
