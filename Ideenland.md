@@ -23,6 +23,8 @@
     * [C3PO]( https://en.wikipedia.org/wiki/C-3PO)
     * [Wall-E + EVE (Wall-E)](https://de.wikipedia.org/wiki/WALL%C2%B7E_%E2%80%93_Der_Letzte_r%C3%A4umt_die_Erde_auf)
 
+### Kino-Filme
+    * 2001 Odyssee im Weltraum(1968) (mit KI: Hal9000)
 
 ### Kunst-Videos Optische Inspiration
 * <https://www.youtube.com/watch?v=BC2dRkm8ATU>
