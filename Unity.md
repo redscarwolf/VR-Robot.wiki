@@ -13,6 +13,9 @@
 
 ### Interaktion
 * greifen und teleporter, <https://www.raywenderlich.com/149239/htc-vive-tutorial-unity>
+* Gewicht von Gegenständen in VR simulieren, verschiedene greifen Ansätze
+   + [Bericht](https://medium.com/@B__REEL/simulating-weight-in-vr-d161e87990b)
+   + [repo](https://github.com/B-Reel/vr-weight)
 
 ### Einstieg
 * [Unity 5 Basics](https://www.youtube.com/watch?v=Ep0rlBQRcVc)
