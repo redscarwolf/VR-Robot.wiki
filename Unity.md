@@ -23,6 +23,9 @@
    + [Bericht](http://www.vrinflux.com/newtonvr-a-free-physics-based-interaction-system-for-unity-and-the-htc-vive/)
    + [repo](https://github.com/TomorrowTodayLabs/NewtonVR/)
 
+### Physik
+* Erfahrungswerte mit Physik bei kombination von [rigitbody und animationen](https://grovecodeblog.wordpress.com/2013/10/30/combining-physics-and-animation-in-unity/)
+
 ### Einstieg
 * [Unity 5 Basics](https://www.youtube.com/watch?v=Ep0rlBQRcVc)
 
@@ -30,6 +33,7 @@
 * [objektorientiertes RPG](https://www.youtube.com/watch?v=36ruPSD7FJk&list=PLcarfczUMN93BfCyNt7l9u6pV_v6fA5Do)
    * 1Teil, navMesh, selbst pfadsuchender char
 * [Making a Simple Game in Unity(Part 1)](https://www.youtube.com/watch?v=qwuPiaFU37w), [Part 2](https://www.youtube.com/watch?v=PqRA3fXVJ6M), [Part 3](https://www.youtube.com/watch?v=Tg4bgOR2HDM), [Part 4](https://www.youtube.com/watch?v=Pi78XUhheD0)
+
 ### Unity-Manual
 * Handpuppe [Ragdoll](https://docs.unity3d.com/Manual/wizard-RagdollWizard.html)
    + generiert zu einem Boned-Charackter den zugehörigen rigitbody mit charackterJoints. Ziemlich genial wenn man einen humanoiden char hat der von den ViveController durch die gegen geworfen werden soll oder anderes.
