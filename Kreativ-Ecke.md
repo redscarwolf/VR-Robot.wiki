@@ -7,7 +7,6 @@
             + und dies nicht nur bei erstellung sondern auch weiterhin um das unity Projekt korrekt zu laden. Dies bedeutet, Jemand der das Projekt öffnen möchte muss Cinema4D installiert haben, wenn .c4d Dateien enthalten sind.
             + hinweis: c4d Dateien werden intern von Unity in fbx dateien umgewandelt.
     + empfholen: [fbx import](https://docs.unity3d.com/Manual/HOWTO-exportFBX.html)
-        + spricht von einem textur-Ordner
 
 
 # Allgemeine Hinweise
