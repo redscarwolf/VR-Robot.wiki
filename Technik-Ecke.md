@@ -2,7 +2,6 @@
 
 * [Unity](https://github.com/redscarwolf/VR-Robot/wiki/Unity)
 + [KI APIs](https://github.com/redscarwolf/VR-Robot/wiki/KI-APIs)
-* Collider in Cinema4D machen?
 
 ---
 
