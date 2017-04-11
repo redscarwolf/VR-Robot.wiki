@@ -7,6 +7,7 @@
 + [Google Vision](https://cloud.google.com/vision/)
 + [Five Simple Ways to Build Artificial Intelligence in 2017](https://www.sitepoint.com/simple-ways-to-build-artificial-intelligence/)
 + [Mark Zuckerberg's Jarvis AI](https://medium.com/the-era-of-apis/how-mark-zuckerberg-proved-ai-is-all-about-apis-7dbacf9e28e1)
++ [AlphaGo AI](http://www.theverge.com/2016/3/14/11219258/google-deepmind-alphago-go-challenge-ai-future)
 
 ## Misc
 
