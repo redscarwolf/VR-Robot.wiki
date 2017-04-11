@@ -16,7 +16,7 @@
 + fbx-Datei in `Project` Bereich reinziehen oder per `Assets/Import New Asset` importieren.
     + ein eigner Materials ordner wird erstellt darin dem Materials die jeweiligen Texturen zuweisen.
 + animationen auftrennen und auf `Apply` drücken
-    +[Unity animation properties](https://unity3d.com/de/learn/tutorials/topics/animation/animation-properties?playlist=17099)
+    + [Unity animation properties](https://unity3d.com/de/learn/tutorials/topics/animation/animation-properties?playlist=17099)
 
 + Sehr gute einführende Videos wie man mit Texturen bzw Materials umzugehen hat und wie diese auf Objekte in unity abgebildet werden. 
     + [Unity Materials](https://unity3d.com/de/learn/tutorials/topics/graphics/materials?playlist=17102)
