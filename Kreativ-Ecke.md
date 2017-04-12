@@ -3,3 +3,6 @@
 * [Cinema4D Tutorial: Bake Global Illumination into a Single Texture](https://www.youtube.com/watch?v=qkjm_N_YBgI)
 
 * [Cinema 4D Tutorial - Intro to Mechanical IK Rigging](https://www.youtube.com/watch?v=nNZkFHFqs_k)
+
+---
+* [KI-APIs](https://github.com/redscarwolf/VR-Robot/wiki/KI-APIs)
