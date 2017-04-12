@@ -12,7 +12,7 @@
 + in einer Animation, alle Animationen abspielen. (diese werden dann in Unity von einander getrennt) 
 + als fbx-Datei exportieren
 
-[test](https://www.youtube.com/watch?v=qkjm_N_YBgI)
+
 
 ### Was muss ich in Unity machen?
 + fbx-Datei in `Project` Bereich reinziehen oder per `Assets/Import New Asset` importieren.
