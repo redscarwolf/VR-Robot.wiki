@@ -1,1 +1,3 @@
-[Cinema 4D nach Unity Hinweise/Grenzen](https://github.com/redscarwolf/VR-Robot/wiki/Cinema4DUnity)
+* [Cinema 4D nach Unity Hinweise/Grenzen](https://github.com/redscarwolf/VR-Robot/wiki/Cinema4DUnity)
+
+* [Cinema4D Tutorial: Bake Global Illumination into a Single Texture](https://www.youtube.com/watch?v=qkjm_N_YBgI)
