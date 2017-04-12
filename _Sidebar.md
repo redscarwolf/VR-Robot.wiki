@@ -4,4 +4,5 @@ Hinweis: Hier können wichtige Links verlinkt werden die von jeder wiki Seite er
    * [Kreativ-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/Kreativ-Ecke)
    * [Technik-Ecke](https://github.com/redscarwolf/VR-Robot/wiki/Technik-Ecke)
       * [unity](https://github.com/redscarwolf/VR-Robot/wiki/Unity)
+      * [ki api](https://github.com/redscarwolf/VR-Robot/wiki/KI-APIs)
 * [Aufgabenstellung](https://github.com/redscarwolf/VR-Robot/wiki/Aufgabenstellung)
