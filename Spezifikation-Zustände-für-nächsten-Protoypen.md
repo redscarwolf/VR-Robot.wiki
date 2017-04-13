@@ -11,6 +11,7 @@ Brauchen wir auf jeden Fall
 
 ## MOVING
 Ist auch wichtig, oder? Sonst können wir das Ding nicht bewegen.
++ Moving besteht höchst wahscheinlich aus 4 animationen, da man Vorwärts, Rückwärts, Links und Rechts braucht. Würde ich rauslassen und erstmal das animierte "Ding" an Ort und Stelle lassen
 
 ## TERRIFIED (erschrocken)
 Das hat Jo so oft erwähnt, dass es sicher schön wäre, das zu haben.
