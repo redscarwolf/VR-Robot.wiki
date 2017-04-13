@@ -4,7 +4,7 @@
 
 **TODO: Recherche ob es eine AI gibt, die wie von Marko vorgeschlagen meine Stimmlage analysiert und in komfortablem Format zurückgibt (JSON)**
 
-Für alle Zustände gilt: Wenn wir nur ein minimum viable product (MVP) machen wollen, können wir den Speech-to-text Service von Watson anzapfen und einfach Voice Kommandos geben.
+Für alle Zustände gilt: Wenn wir nur ein minimum viable product (MVP) machen wollen, können wir den Speech-to-text Service von Watson anzapfen und einfach Voice Kommandos geben. Oder mit dem Natural Language Classifier Service ein etwas aufwändigeres Mapping von Input (Sprache) auf bestimmte Klassen (Zustände).
 
 ## IDLE
 Brauchen wir auf jeden Fall
