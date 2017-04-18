@@ -9,6 +9,11 @@
 + [Mark Zuckerberg's Jarvis AI](https://medium.com/the-era-of-apis/how-mark-zuckerberg-proved-ai-is-all-about-apis-7dbacf9e28e1)
 + [AlphaGo AI](http://www.theverge.com/2016/3/14/11219258/google-deepmind-alphago-go-challenge-ai-future)
 
+Emotionen aus Stimme
++ [Beyondverbal](http://www.beyondverbal.com/api/)
++ [Good Vibrations](http://www.good-vibrations.nl/)
++ [Vokaturi](http://developers.vokaturi.com/getting-started/overview)
+
 ## Misc
 
 + <https://www.informatik.uni-augsburg.de/lehrstuehle/hcm/projects/tools/emovoice/> (not 100% proved !!!)
