@@ -30,6 +30,20 @@
 * [Unity 5 Basics](https://www.youtube.com/watch?v=Ep0rlBQRcVc)
 
 ### Sonstiges
+* Haare/Fell erzeugen:
+   * Mit Kosten verbundene Lösungen(Assets) dafür dynamisch(beweglich):
+      * [Fur Factory](https://www.assetstore.unity3d.com/en/#!/content/63526) -> 30€
+      * [Hair Designer](https://www.assetstore.unity3d.com/en/#!/content/71471) -> 60€
+      * [Quick Fur](https://www.assetstore.unity3d.com/en/#!/content/11866) -> 25€
+   * Kostenlose Lösungen(Assets) dafür unbewelich:
+      * [Fur Shader](https://forum.unity3d.com/threads/fur-shader.4581/)
+   * Lösungen zum selber scripten (Lohnt sich eher für lange Haare und "Haargruppen", für Fell fast nicht möglich):
+      * Cloth-Componente in Unity, für Kleidung gedacht, aber damit lassen sich auch lange Haare/Tentakeln etc darstellen
+        [siehe hier](https://docs.unity3d.com/Manual/class-Cloth.html)
+      * Komplett eigenen Shader/Assets schreiben ([Youtube-Serie dazu](https://vimeo.com/7508405))->sehr zeitintensiv
+   * Lösung innerhalb von Cinema4D/Blender:
+      * Objekt erzeugen und halt per Animation und Bones animieren. Eignet sich auch nur für Tentakel/langes Haar etc.
+      * evtl. [so](https://vimeo.com/7508405)? Geht angeblich so auch in Cinema4D -> Unsicher ob das so stimmt.
 * [objektorientiertes RPG](https://www.youtube.com/watch?v=36ruPSD7FJk&list=PLcarfczUMN93BfCyNt7l9u6pV_v6fA5Do)
    * 1Teil, navMesh, selbst pfadsuchender char
 * [Making a Simple Game in Unity(Part 1)](https://www.youtube.com/watch?v=qwuPiaFU37w), [Part 2](https://www.youtube.com/watch?v=PqRA3fXVJ6M), [Part 3](https://www.youtube.com/watch?v=Tg4bgOR2HDM), [Part 4](https://www.youtube.com/watch?v=Pi78XUhheD0)
