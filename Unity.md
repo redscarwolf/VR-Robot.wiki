@@ -37,7 +37,7 @@
       * [Quick Fur](https://www.assetstore.unity3d.com/en/#!/content/11866) -> 25€
    * Kostenlose Lösungen(Assets) dafür unbewelich:
       * [Fur Shader](https://forum.unity3d.com/threads/fur-shader.4581/)
-   * Lösungen zum selber scripten (Lohnt sich eher für lange Haare und "Haargruppen", für Fell fast nicht möglich):
+   * Lösungen zum selber scripten:
       * Cloth-Componente in Unity, für Kleidung gedacht, aber damit lassen sich auch lange Haare/Tentakeln etc darstellen
         [siehe hier](https://docs.unity3d.com/Manual/class-Cloth.html)
       * Komplett eigenen Shader/Assets schreiben ([Youtube-Serie dazu](https://vimeo.com/7508405))->sehr zeitintensiv
