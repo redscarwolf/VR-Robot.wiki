@@ -44,6 +44,8 @@
    * Lösung innerhalb von Cinema4D/Blender:
       * Objekt erzeugen und halt per Animation und Bones. Eignet sich eig. auch nur für Tentakel/langes Haar etc.
       * evtl. Interessant für den ein oder anderen? [Erzeugung von Haaren per mesh planes (Blender)](https://vimeo.com/7508405) Geht angeblich so auch in Cinema4D -> Unsicher ob das so stimmt + Unbewegliches Haar(nur per Animation beweglich).
+* Sichtbarkeit ändern->[etwa wie hier](http://answers.unity3d.com/questions/863381/how-do-i-change-the-transparency-of-objects.html)
+* Animationen unterbrechen->[etwa wie hier](https://forum.unity3d.com/threads/how-do-you-allow-animations-to-interrupt-each-other.313216/)
 * [objektorientiertes RPG](https://www.youtube.com/watch?v=36ruPSD7FJk&list=PLcarfczUMN93BfCyNt7l9u6pV_v6fA5Do)
    * 1Teil, navMesh, selbst pfadsuchender char
 * [Making a Simple Game in Unity(Part 1)](https://www.youtube.com/watch?v=qwuPiaFU37w), [Part 2](https://www.youtube.com/watch?v=PqRA3fXVJ6M), [Part 3](https://www.youtube.com/watch?v=Tg4bgOR2HDM), [Part 4](https://www.youtube.com/watch?v=Pi78XUhheD0)
