@@ -2,6 +2,8 @@
 
 ## Unity Tool:
 * [VR-Editor](http://www.vrnerds.de/unity-editor-vr-veroeffentlicht/) ist noch in einer Entwicklungsphase. [Anleitung](https://docs.google.com/document/d/1IFQve5gAOb1gQzIhhtEr3WLrctJhsoJxl6j07pg2DYA/edit)
+   + [howToIntsall Video](https://www.youtube.com/watch?v=vAxPoVmhvaw)
+   + [download from unity](https://blogs.unity3d.com/2016/12/15/editorvr-experimental-build-available-today/)
 * test driven development TDD mit [NUnit and NSubstitute](https://www.youtube.com/watch?v=GIJptHunxow&t=1s)
     * das bespiel aus der Presentation [git repo](https://github.com/mstarks/unite-talk)
     * das tutorial auf dem er aufbaut [roll-a-ball-tut](https://unity3d.com/de/learn/tutorials/projects/roll-ball-tutorial)
