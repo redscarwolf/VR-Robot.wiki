@@ -3,6 +3,7 @@
 ## API's 
 
 + [machinebox](https://machinebox.io/)
+   + gesichterkennung
 + microsoft [computer-vision-api](https://www.microsoft.com/cognitive-services/en-us/computer-vision-api)
    + bilderkennung
    + texterkennung auf bildern
